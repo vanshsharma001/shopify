@@ -1,0 +1,12 @@
+# Query: shopsy
+# ContextLines: 1
+
+2 results - 1 file
+
+src\components\Footer\Footer.jsx:
+  19                <img src={footerLogo} alt="logo" className="w-12 h-12" />
+  20:               <h1 className="text-2xl font-semibold tracking-wide">Shopsy</h1>
+  21              </div>
+  22              <p className="text-gray-300 leading-relaxed text-sm">
+  23:               Discover elegance in every thread. Shopy brings you the finest in
+  24                style and comfort, curated just for you.
